@@ -20,7 +20,7 @@
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
-    "@preact/signals": "^2.11.3",
+    "@preact/signals": "^2.11.4",
     "chart.js": "^4.6.1",
     "chartjs-adapter-dayjs-4": "^1.0.4",
     "chartjs-plugin-annotation": "^3.1.0",
@@ -30,14 +30,14 @@
     "preact": "^10.29.8",
     "preact-fetching": "^1.0.0",
     "preact-iso": "^2.12.2",
-    "preact-render-to-string": "^6.8.1"
+    "preact-render-to-string": "^6.8.2"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
     "@tailwindcss/vite": "^4.3.3",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/preact": "^3.2.6",
-    "autoprefixer": "^10.6.1",
+    "autoprefixer": "^10.7.0",
     "eslint": "^9.39.4",
     "eslint-config-preact": "^2.0.0",
     "globals": "^17.13.0",
@@ -45,7 +45,7 @@
     "prettier": "^3.9.10",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.1.11",
-    "vite": "^8.3.4",
+    "vite": "^8.4.0",
     "vitest": "^5.0.5"
   }
 }
